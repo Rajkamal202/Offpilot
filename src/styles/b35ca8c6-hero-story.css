@@ -1,0 +1,3 @@
+/* Theme changes keep the hero artwork in the same pose. Scrolling still
+   moves the outer wrappers through hero-story.js. */
+.hero-doodle-layer .distraction img{animation:none}

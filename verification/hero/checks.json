@@ -1,0 +1,896 @@
+[
+  {
+    "theme": "light",
+    "width": 320,
+    "height": 740,
+    "hero": {
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 649.859375,
+      "top": 0,
+      "right": 320,
+      "bottom": 649.859375,
+      "left": 0
+    },
+    "heading": {
+      "x": 51.796875,
+      "y": 155,
+      "width": 216.40625,
+      "height": 125.109375,
+      "top": 155,
+      "right": 268.203125,
+      "bottom": 280.109375,
+      "left": 51.796875
+    },
+    "header": {
+      "x": 12,
+      "y": 12,
+      "width": 296,
+      "height": 50,
+      "top": 12,
+      "right": 308,
+      "bottom": 62,
+      "left": 12
+    },
+    "eyebrow": {
+      "x": 48.5625,
+      "y": 116,
+      "width": 222.875,
+      "height": 15,
+      "top": 116,
+      "right": 271.4375,
+      "bottom": 131,
+      "left": 48.5625
+    },
+    "actions": {
+      "x": 28.65625,
+      "y": 464.265625,
+      "width": 262.6875,
+      "height": 48,
+      "top": 464.265625,
+      "right": 291.34375,
+      "bottom": 512.265625,
+      "left": 28.65625
+    },
+    "overflow": 0,
+    "scrollLineWidth": 1,
+    "artworkCount": 2,
+    "actionHeights": [
+      48,
+      48
+    ],
+    "errors": []
+  },
+  {
+    "theme": "light",
+    "width": 375,
+    "height": 812,
+    "hero": {
+      "x": 0,
+      "y": 0,
+      "width": 375,
+      "height": 598.578125,
+      "top": 0,
+      "right": 375,
+      "bottom": 598.578125,
+      "left": 0
+    },
+    "heading": {
+      "x": 79.296875,
+      "y": 156.5,
+      "width": 216.40625,
+      "height": 125.109375,
+      "top": 156.5,
+      "right": 295.703125,
+      "bottom": 281.609375,
+      "left": 79.296875
+    },
+    "header": {
+      "x": 12,
+      "y": 12,
+      "width": 351,
+      "height": 50,
+      "top": 12,
+      "right": 363,
+      "bottom": 62,
+      "left": 12
+    },
+    "eyebrow": {
+      "x": 64.921875,
+      "y": 116,
+      "width": 245.15625,
+      "height": 16.5,
+      "top": 116,
+      "right": 310.078125,
+      "bottom": 132.5,
+      "left": 64.921875
+    },
+    "actions": {
+      "x": 43.78125,
+      "y": 412.984375,
+      "width": 287.421875,
+      "height": 48,
+      "top": 412.984375,
+      "right": 331.203125,
+      "bottom": 460.984375,
+      "left": 43.78125
+    },
+    "overflow": 0,
+    "scrollLineWidth": 1,
+    "artworkCount": 2,
+    "actionHeights": [
+      48,
+      48
+    ],
+    "errors": []
+  },
+  {
+    "theme": "light",
+    "width": 390,
+    "height": 844,
+    "hero": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 598.578125,
+      "top": 0,
+      "right": 390,
+      "bottom": 598.578125,
+      "left": 0
+    },
+    "heading": {
+      "x": 86.796875,
+      "y": 156.5,
+      "width": 216.40625,
+      "height": 125.109375,
+      "top": 156.5,
+      "right": 303.203125,
+      "bottom": 281.609375,
+      "left": 86.796875
+    },
+    "header": {
+      "x": 12,
+      "y": 12,
+      "width": 366,
+      "height": 50,
+      "top": 12,
+      "right": 378,
+      "bottom": 62,
+      "left": 12
+    },
+    "eyebrow": {
+      "x": 72.421875,
+      "y": 116,
+      "width": 245.15625,
+      "height": 16.5,
+      "top": 116,
+      "right": 317.578125,
+      "bottom": 132.5,
+      "left": 72.421875
+    },
+    "actions": {
+      "x": 51.28125,
+      "y": 412.984375,
+      "width": 287.421875,
+      "height": 48,
+      "top": 412.984375,
+      "right": 338.703125,
+      "bottom": 460.984375,
+      "left": 51.28125
+    },
+    "overflow": 0,
+    "scrollLineWidth": 1,
+    "artworkCount": 2,
+    "actionHeights": [
+      48,
+      48
+    ],
+    "errors": []
+  },
+  {
+    "theme": "light",
+    "width": 768,
+    "height": 1024,
+    "hero": {
+      "x": 0,
+      "y": 0,
+      "width": 768,
+      "height": 940,
+      "top": 0,
+      "right": 768,
+      "bottom": 940,
+      "left": 0
+    },
+    "heading": {
+      "x": 225.859375,
+      "y": 291.734375,
+      "width": 316.28125,
+      "height": 180.25,
+      "top": 291.734375,
+      "right": 542.140625,
+      "bottom": 471.984375,
+      "left": 225.859375
+    },
+    "header": {
+      "x": 12,
+      "y": 12,
+      "width": 744,
+      "height": 50,
+      "top": 12,
+      "right": 756,
+      "bottom": 62,
+      "left": 12
+    },
+    "eyebrow": {
+      "x": 238.875,
+      "y": 246.734375,
+      "width": 290.25,
+      "height": 18,
+      "top": 246.734375,
+      "right": 529.125,
+      "bottom": 264.734375,
+      "left": 238.875
+    },
+    "actions": {
+      "x": 227.28125,
+      "y": 618.75,
+      "width": 313.421875,
+      "height": 52,
+      "top": 618.75,
+      "right": 540.703125,
+      "bottom": 670.75,
+      "left": 227.28125
+    },
+    "overflow": 0,
+    "scrollLineWidth": 1,
+    "artworkCount": 6,
+    "actionHeights": [
+      52,
+      52
+    ],
+    "errors": []
+  },
+  {
+    "theme": "light",
+    "width": 1280,
+    "height": 720,
+    "hero": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "top": 0,
+      "right": 1280,
+      "bottom": 720,
+      "left": 0
+    },
+    "heading": {
+      "x": 453.5625,
+      "y": 171.15625,
+      "width": 372.875,
+      "height": 210.34375,
+      "top": 171.15625,
+      "right": 826.4375,
+      "bottom": 381.5,
+      "left": 453.5625
+    },
+    "header": {
+      "x": 120,
+      "y": 14,
+      "width": 1040,
+      "height": 50.59375,
+      "top": 14,
+      "right": 1160,
+      "bottom": 64.59375,
+      "left": 120
+    },
+    "eyebrow": {
+      "x": 494.875,
+      "y": 133.15625,
+      "width": 290.25,
+      "height": 18,
+      "top": 133.15625,
+      "right": 785.125,
+      "bottom": 151.15625,
+      "left": 494.875
+    },
+    "actions": {
+      "x": 483.28125,
+      "y": 513.265625,
+      "width": 313.421875,
+      "height": 52,
+      "top": 513.265625,
+      "right": 796.703125,
+      "bottom": 565.265625,
+      "left": 483.28125
+    },
+    "overflow": 0,
+    "scrollLineWidth": 1,
+    "artworkCount": 6,
+    "actionHeights": [
+      52,
+      52
+    ],
+    "errors": []
+  },
+  {
+    "theme": "light",
+    "width": 1440,
+    "height": 900,
+    "hero": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900,
+      "top": 0,
+      "right": 1440,
+      "bottom": 900,
+      "left": 0
+    },
+    "heading": {
+      "x": 480.296875,
+      "y": 217.8125,
+      "width": 479.40625,
+      "height": 267.03125,
+      "top": 217.8125,
+      "right": 959.703125,
+      "bottom": 484.84375,
+      "left": 480.296875
+    },
+    "header": {
+      "x": 200,
+      "y": 14,
+      "width": 1040,
+      "height": 50.59375,
+      "top": 14,
+      "right": 1240,
+      "bottom": 64.59375,
+      "left": 200
+    },
+    "eyebrow": {
+      "x": 574.875,
+      "y": 172.8125,
+      "width": 290.25,
+      "height": 18,
+      "top": 172.8125,
+      "right": 865.125,
+      "bottom": 190.8125,
+      "left": 574.875
+    },
+    "actions": {
+      "x": 563.28125,
+      "y": 631.609375,
+      "width": 313.421875,
+      "height": 52,
+      "top": 631.609375,
+      "right": 876.703125,
+      "bottom": 683.609375,
+      "left": 563.28125
+    },
+    "overflow": 0,
+    "scrollLineWidth": 1,
+    "artworkCount": 6,
+    "actionHeights": [
+      52,
+      52
+    ],
+    "errors": []
+  },
+  {
+    "theme": "light",
+    "width": 1920,
+    "height": 1080,
+    "hero": {
+      "x": 160,
+      "y": 0,
+      "width": 1600,
+      "height": 940,
+      "top": 0,
+      "right": 1760,
+      "bottom": 940,
+      "left": 160
+    },
+    "heading": {
+      "x": 718.625,
+      "y": 252.21875,
+      "width": 482.734375,
+      "height": 268.8125,
+      "top": 252.21875,
+      "right": 1201.359375,
+      "bottom": 521.03125,
+      "left": 718.625
+    },
+    "header": {
+      "x": 440,
+      "y": 14,
+      "width": 1040,
+      "height": 50.59375,
+      "top": 14,
+      "right": 1480,
+      "bottom": 64.59375,
+      "left": 440
+    },
+    "eyebrow": {
+      "x": 814.875,
+      "y": 207.21875,
+      "width": 290.25,
+      "height": 18,
+      "top": 207.21875,
+      "right": 1105.125,
+      "bottom": 225.21875,
+      "left": 814.875
+    },
+    "actions": {
+      "x": 803.28125,
+      "y": 667.796875,
+      "width": 313.421875,
+      "height": 52,
+      "top": 667.796875,
+      "right": 1116.703125,
+      "bottom": 719.796875,
+      "left": 803.28125
+    },
+    "overflow": 0,
+    "scrollLineWidth": 1,
+    "artworkCount": 6,
+    "actionHeights": [
+      52,
+      52
+    ],
+    "errors": []
+  },
+  {
+    "theme": "dark",
+    "width": 320,
+    "height": 740,
+    "hero": {
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 649.859375,
+      "top": 0,
+      "right": 320,
+      "bottom": 649.859375,
+      "left": 0
+    },
+    "heading": {
+      "x": 51.796875,
+      "y": 155,
+      "width": 216.40625,
+      "height": 125.109375,
+      "top": 155,
+      "right": 268.203125,
+      "bottom": 280.109375,
+      "left": 51.796875
+    },
+    "header": {
+      "x": 12,
+      "y": 12,
+      "width": 296,
+      "height": 50,
+      "top": 12,
+      "right": 308,
+      "bottom": 62,
+      "left": 12
+    },
+    "eyebrow": {
+      "x": 48.5625,
+      "y": 116,
+      "width": 222.875,
+      "height": 15,
+      "top": 116,
+      "right": 271.4375,
+      "bottom": 131,
+      "left": 48.5625
+    },
+    "actions": {
+      "x": 28.65625,
+      "y": 464.265625,
+      "width": 262.6875,
+      "height": 48,
+      "top": 464.265625,
+      "right": 291.34375,
+      "bottom": 512.265625,
+      "left": 28.65625
+    },
+    "overflow": 0,
+    "scrollLineWidth": 1,
+    "artworkCount": 2,
+    "actionHeights": [
+      48,
+      48
+    ],
+    "errors": []
+  },
+  {
+    "theme": "dark",
+    "width": 375,
+    "height": 812,
+    "hero": {
+      "x": 0,
+      "y": 0,
+      "width": 375,
+      "height": 598.578125,
+      "top": 0,
+      "right": 375,
+      "bottom": 598.578125,
+      "left": 0
+    },
+    "heading": {
+      "x": 79.296875,
+      "y": 156.5,
+      "width": 216.40625,
+      "height": 125.109375,
+      "top": 156.5,
+      "right": 295.703125,
+      "bottom": 281.609375,
+      "left": 79.296875
+    },
+    "header": {
+      "x": 12,
+      "y": 12,
+      "width": 351,
+      "height": 50,
+      "top": 12,
+      "right": 363,
+      "bottom": 62,
+      "left": 12
+    },
+    "eyebrow": {
+      "x": 64.921875,
+      "y": 116,
+      "width": 245.15625,
+      "height": 16.5,
+      "top": 116,
+      "right": 310.078125,
+      "bottom": 132.5,
+      "left": 64.921875
+    },
+    "actions": {
+      "x": 43.78125,
+      "y": 412.984375,
+      "width": 287.421875,
+      "height": 48,
+      "top": 412.984375,
+      "right": 331.203125,
+      "bottom": 460.984375,
+      "left": 43.78125
+    },
+    "overflow": 0,
+    "scrollLineWidth": 1,
+    "artworkCount": 2,
+    "actionHeights": [
+      48,
+      48
+    ],
+    "errors": []
+  },
+  {
+    "theme": "dark",
+    "width": 390,
+    "height": 844,
+    "hero": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 598.578125,
+      "top": 0,
+      "right": 390,
+      "bottom": 598.578125,
+      "left": 0
+    },
+    "heading": {
+      "x": 86.796875,
+      "y": 156.5,
+      "width": 216.40625,
+      "height": 125.109375,
+      "top": 156.5,
+      "right": 303.203125,
+      "bottom": 281.609375,
+      "left": 86.796875
+    },
+    "header": {
+      "x": 12,
+      "y": 12,
+      "width": 366,
+      "height": 50,
+      "top": 12,
+      "right": 378,
+      "bottom": 62,
+      "left": 12
+    },
+    "eyebrow": {
+      "x": 72.421875,
+      "y": 116,
+      "width": 245.15625,
+      "height": 16.5,
+      "top": 116,
+      "right": 317.578125,
+      "bottom": 132.5,
+      "left": 72.421875
+    },
+    "actions": {
+      "x": 51.28125,
+      "y": 412.984375,
+      "width": 287.421875,
+      "height": 48,
+      "top": 412.984375,
+      "right": 338.703125,
+      "bottom": 460.984375,
+      "left": 51.28125
+    },
+    "overflow": 0,
+    "scrollLineWidth": 1,
+    "artworkCount": 2,
+    "actionHeights": [
+      48,
+      48
+    ],
+    "errors": []
+  },
+  {
+    "theme": "dark",
+    "width": 768,
+    "height": 1024,
+    "hero": {
+      "x": 0,
+      "y": 0,
+      "width": 768,
+      "height": 940,
+      "top": 0,
+      "right": 768,
+      "bottom": 940,
+      "left": 0
+    },
+    "heading": {
+      "x": 225.859375,
+      "y": 291.734375,
+      "width": 316.28125,
+      "height": 180.25,
+      "top": 291.734375,
+      "right": 542.140625,
+      "bottom": 471.984375,
+      "left": 225.859375
+    },
+    "header": {
+      "x": 12,
+      "y": 12,
+      "width": 744,
+      "height": 50,
+      "top": 12,
+      "right": 756,
+      "bottom": 62,
+      "left": 12
+    },
+    "eyebrow": {
+      "x": 238.875,
+      "y": 246.734375,
+      "width": 290.25,
+      "height": 18,
+      "top": 246.734375,
+      "right": 529.125,
+      "bottom": 264.734375,
+      "left": 238.875
+    },
+    "actions": {
+      "x": 227.28125,
+      "y": 618.75,
+      "width": 313.421875,
+      "height": 52,
+      "top": 618.75,
+      "right": 540.703125,
+      "bottom": 670.75,
+      "left": 227.28125
+    },
+    "overflow": 0,
+    "scrollLineWidth": 1,
+    "artworkCount": 6,
+    "actionHeights": [
+      52,
+      52
+    ],
+    "errors": []
+  },
+  {
+    "theme": "dark",
+    "width": 1280,
+    "height": 720,
+    "hero": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "top": 0,
+      "right": 1280,
+      "bottom": 720,
+      "left": 0
+    },
+    "heading": {
+      "x": 453.5625,
+      "y": 171.15625,
+      "width": 372.875,
+      "height": 210.34375,
+      "top": 171.15625,
+      "right": 826.4375,
+      "bottom": 381.5,
+      "left": 453.5625
+    },
+    "header": {
+      "x": 120,
+      "y": 14,
+      "width": 1040,
+      "height": 50.59375,
+      "top": 14,
+      "right": 1160,
+      "bottom": 64.59375,
+      "left": 120
+    },
+    "eyebrow": {
+      "x": 494.875,
+      "y": 133.15625,
+      "width": 290.25,
+      "height": 18,
+      "top": 133.15625,
+      "right": 785.125,
+      "bottom": 151.15625,
+      "left": 494.875
+    },
+    "actions": {
+      "x": 483.28125,
+      "y": 513.265625,
+      "width": 313.421875,
+      "height": 52,
+      "top": 513.265625,
+      "right": 796.703125,
+      "bottom": 565.265625,
+      "left": 483.28125
+    },
+    "overflow": 0,
+    "scrollLineWidth": 1,
+    "artworkCount": 6,
+    "actionHeights": [
+      52,
+      52
+    ],
+    "errors": []
+  },
+  {
+    "theme": "dark",
+    "width": 1440,
+    "height": 900,
+    "hero": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900,
+      "top": 0,
+      "right": 1440,
+      "bottom": 900,
+      "left": 0
+    },
+    "heading": {
+      "x": 480.296875,
+      "y": 217.8125,
+      "width": 479.40625,
+      "height": 267.03125,
+      "top": 217.8125,
+      "right": 959.703125,
+      "bottom": 484.84375,
+      "left": 480.296875
+    },
+    "header": {
+      "x": 200,
+      "y": 14,
+      "width": 1040,
+      "height": 50.59375,
+      "top": 14,
+      "right": 1240,
+      "bottom": 64.59375,
+      "left": 200
+    },
+    "eyebrow": {
+      "x": 574.875,
+      "y": 172.8125,
+      "width": 290.25,
+      "height": 18,
+      "top": 172.8125,
+      "right": 865.125,
+      "bottom": 190.8125,
+      "left": 574.875
+    },
+    "actions": {
+      "x": 563.28125,
+      "y": 631.609375,
+      "width": 313.421875,
+      "height": 52,
+      "top": 631.609375,
+      "right": 876.703125,
+      "bottom": 683.609375,
+      "left": 563.28125
+    },
+    "overflow": 0,
+    "scrollLineWidth": 1,
+    "artworkCount": 6,
+    "actionHeights": [
+      52,
+      52
+    ],
+    "errors": []
+  },
+  {
+    "theme": "dark",
+    "width": 1920,
+    "height": 1080,
+    "hero": {
+      "x": 160,
+      "y": 0,
+      "width": 1600,
+      "height": 940,
+      "top": 0,
+      "right": 1760,
+      "bottom": 940,
+      "left": 160
+    },
+    "heading": {
+      "x": 718.625,
+      "y": 252.21875,
+      "width": 482.734375,
+      "height": 268.8125,
+      "top": 252.21875,
+      "right": 1201.359375,
+      "bottom": 521.03125,
+      "left": 718.625
+    },
+    "header": {
+      "x": 440,
+      "y": 14,
+      "width": 1040,
+      "height": 50.59375,
+      "top": 14,
+      "right": 1480,
+      "bottom": 64.59375,
+      "left": 440
+    },
+    "eyebrow": {
+      "x": 814.875,
+      "y": 207.21875,
+      "width": 290.25,
+      "height": 18,
+      "top": 207.21875,
+      "right": 1105.125,
+      "bottom": 225.21875,
+      "left": 814.875
+    },
+    "actions": {
+      "x": 803.28125,
+      "y": 667.796875,
+      "width": 313.421875,
+      "height": 52,
+      "top": 667.796875,
+      "right": 1116.703125,
+      "bottom": 719.796875,
+      "left": 803.28125
+    },
+    "overflow": 0,
+    "scrollLineWidth": 1,
+    "artworkCount": 6,
+    "actionHeights": [
+      52,
+      52
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "reducedMotion": true,
+    "cpuThrottle": 4,
+    "runningHeroAnimations": 0
+  },
+  {
+    "width": 1440,
+    "reducedMotion": true,
+    "cpuThrottle": 4,
+    "runningHeroAnimations": 0
+  }
+]

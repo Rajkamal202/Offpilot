@@ -1,0 +1,242 @@
+{
+  "url": "http://127.0.0.1:3101",
+  "generatedAt": "2026-12-02T03:51:37.659Z",
+  "note": "Headless lab numbers; use them to compare before/after, not as field data.",
+  "runs": [
+    {
+      "reducedMotion": "no-preference",
+      "width": 1440,
+      "errors": [],
+      "horizontalOverflowPx": 0,
+      "overflowCulprits": [],
+      "stuckInvisible": [
+        {
+          "tag": "img",
+          "text": "Instagram running inside Offpilot. The bottom bar has Home, ",
+          "reason": "visibility hidden on <img.shot.shot-light>"
+        }
+      ],
+      "contentNeverInViewport": 45,
+      "scrollHeight": 13640,
+      "frameP50ms": 16.7,
+      "frameP95ms": 33.3,
+      "framesOver33ms": 9,
+      "frameCount": 449,
+      "longAnimationFrames": 5,
+      "worstLoafMs": 599,
+      "cls": 0.155,
+      "layoutShifts": [
+        {
+          "value": 0.071,
+          "sources": [
+            "<div.removes-inner>"
+          ]
+        },
+        {
+          "value": 0.015,
+          "sources": [
+            "<figure.sl-extension-detail>"
+          ]
+        },
+        {
+          "value": 0.012,
+          "sources": [
+            "<figure.sl-extension-detail>"
+          ]
+        },
+        {
+          "value": 0.011,
+          "sources": [
+            "<div.hero-title-art>",
+            "#text",
+            "<nav#header-navigation.header-nav>",
+            "<svg>",
+            "<div.hero-base>"
+          ]
+        },
+        {
+          "value": 0.011,
+          "sources": [
+            "<div.removes-inner>"
+          ]
+        },
+        {
+          "value": 0.005,
+          "sources": [
+            "<figure.sl-extension-detail>"
+          ]
+        }
+      ]
+    },
+    {
+      "reducedMotion": "no-preference",
+      "width": 390,
+      "errors": [],
+      "horizontalOverflowPx": 0,
+      "overflowCulprits": [],
+      "stuckInvisible": [
+        {
+          "tag": "img",
+          "text": "YouTube running inside Offpilot. The bottom bar has Home and",
+          "reason": "visibility hidden on <img.shot.shot-light>"
+        },
+        {
+          "tag": "img",
+          "text": "Snapchat running inside Offpilot. The top control has Chat a",
+          "reason": "visibility hidden on <img.shot.shot-light>"
+        },
+        {
+          "tag": "a",
+          "text": "““Short-form video use is linked to poorer mental health, sh",
+          "reason": "not visible"
+        }
+      ],
+      "contentNeverInViewport": 55,
+      "scrollHeight": 10679,
+      "frameP50ms": 16.7,
+      "frameP95ms": 33.3,
+      "framesOver33ms": 9,
+      "frameCount": 481,
+      "longAnimationFrames": 3,
+      "worstLoafMs": 511,
+      "cls": 0.059,
+      "layoutShifts": [
+        {
+          "value": 0.043,
+          "sources": [
+            "<div.removes-inner>"
+          ]
+        },
+        {
+          "value": 0.007,
+          "sources": [
+            "<div.hero-title-art>",
+            "#text",
+            "<div.hero-base>",
+            "<svg>"
+          ]
+        }
+      ]
+    },
+    {
+      "reducedMotion": "reduce",
+      "width": 1440,
+      "errors": [],
+      "horizontalOverflowPx": 0,
+      "overflowCulprits": [],
+      "stuckInvisible": [
+        {
+          "tag": "video",
+          "text": "",
+          "reason": "opacity 0 on <video.film-local-video>"
+        },
+        {
+          "tag": "img",
+          "text": "Instagram running inside Offpilot. The bottom bar has Home, ",
+          "reason": "visibility hidden on <img.shot.shot-light>"
+        },
+        {
+          "tag": "img",
+          "text": "YouTube running inside Offpilot. The bottom bar has Home and",
+          "reason": "visibility hidden on <img.shot.shot-light>"
+        },
+        {
+          "tag": "img",
+          "text": "Snapchat running inside Offpilot. The top control has Chat a",
+          "reason": "visibility hidden on <img.shot.shot-light>"
+        }
+      ],
+      "contentNeverInViewport": 43,
+      "scrollHeight": 12426,
+      "frameP50ms": 16.7,
+      "frameP95ms": 16.7,
+      "framesOver33ms": 2,
+      "frameCount": 375,
+      "longAnimationFrames": 2,
+      "worstLoafMs": 514,
+      "cls": 0.013,
+      "layoutShifts": [
+        {
+          "value": 0.013,
+          "sources": [
+            "<div.hero-title-art>",
+            "#text",
+            "#text",
+            "<nav#header-navigation.header-nav>",
+            "<svg>"
+          ]
+        }
+      ]
+    },
+    {
+      "reducedMotion": "reduce",
+      "width": 390,
+      "errors": [],
+      "horizontalOverflowPx": 0,
+      "overflowCulprits": [],
+      "stuckInvisible": [
+        {
+          "tag": "video",
+          "text": "",
+          "reason": "opacity 0 on <video.film-local-video>"
+        },
+        {
+          "tag": "img",
+          "text": "Instagram running inside Offpilot. The bottom bar has Home, ",
+          "reason": "visibility hidden on <img.shot.shot-light>"
+        },
+        {
+          "tag": "img",
+          "text": "YouTube running inside Offpilot. The bottom bar has Home and",
+          "reason": "visibility hidden on <img.shot.shot-light>"
+        },
+        {
+          "tag": "img",
+          "text": "Snapchat running inside Offpilot. The top control has Chat a",
+          "reason": "visibility hidden on <img.shot.shot-light>"
+        }
+      ],
+      "contentNeverInViewport": 54,
+      "scrollHeight": 7178,
+      "frameP50ms": 16.7,
+      "frameP95ms": 16.8,
+      "framesOver33ms": 1,
+      "frameCount": 355,
+      "longAnimationFrames": 1,
+      "worstLoafMs": 82,
+      "cls": 0.009,
+      "layoutShifts": [
+        {
+          "value": 0.009,
+          "sources": [
+            "<div.hero-title-art>",
+            "#text",
+            "<div.hero-base>",
+            "<p.hero-availability>",
+            "<svg>"
+          ]
+        }
+      ]
+    }
+  ],
+  "problems": [
+    "no-preference@1440: <img> \"Instagram running inside Offpilot. The bottom bar has Home, \" was in the viewport but never visible (visibility hidden on <img.shot.shot-light>)",
+    "no-preference@1440: CLS 0.155 > 0.1, largest shifts: 0.071 <div.removes-inner>; 0.015 <figure.sl-extension-detail>; 0.012 <figure.sl-extension-detail>",
+    "no-preference@1440: p95 frame 33.3ms while scrolling (target <= 17-20ms)",
+    "no-preference@1440: long animation frame of 599ms",
+    "no-preference@390: <img> \"YouTube running inside Offpilot. The bottom bar has Home and\" was in the viewport but never visible (visibility hidden on <img.shot.shot-light>)",
+    "no-preference@390: <img> \"Snapchat running inside Offpilot. The top control has Chat a\" was in the viewport but never visible (visibility hidden on <img.shot.shot-light>)",
+    "no-preference@390: <a> \"““Short-form video use is linked to poorer mental health, sh\" was in the viewport but never visible (not visible)",
+    "no-preference@390: p95 frame 33.3ms while scrolling (target <= 17-20ms)",
+    "no-preference@390: long animation frame of 511ms",
+    "reduce@1440: <video> \"\" was in the viewport but never visible (opacity 0 on <video.film-local-video>)",
+    "reduce@1440: <img> \"Instagram running inside Offpilot. The bottom bar has Home, \" was in the viewport but never visible (visibility hidden on <img.shot.shot-light>)",
+    "reduce@1440: <img> \"YouTube running inside Offpilot. The bottom bar has Home and\" was in the viewport but never visible (visibility hidden on <img.shot.shot-light>)",
+    "reduce@1440: <img> \"Snapchat running inside Offpilot. The top control has Chat a\" was in the viewport but never visible (visibility hidden on <img.shot.shot-light>)",
+    "reduce@1440: long animation frame of 514ms",
+    "reduce@390: <video> \"\" was in the viewport but never visible (opacity 0 on <video.film-local-video>)",
+    "reduce@390: <img> \"Instagram running inside Offpilot. The bottom bar has Home, \" was in the viewport but never visible (visibility hidden on <img.shot.shot-light>)",
+    "reduce@390: <img> \"YouTube running inside Offpilot. The bottom bar has Home and\" was in the viewport but never visible (visibility hidden on <img.shot.shot-light>)",
+    "reduce@390: <img> \"Snapchat running inside Offpilot. The top control has Chat a\" was in the viewport but never visible (visibility hidden on <img.shot.shot-light>)"
+  ]
+}

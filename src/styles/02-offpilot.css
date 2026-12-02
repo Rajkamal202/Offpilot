@@ -1,0 +1,20 @@
+/* These overlays only cover the original brand labels in the recovered images. */
+.device.product-phone::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: url('/assets/brand/offpilot-ios-dark.svg') center / 100% 100% no-repeat;
+}
+html[data-theme="light"] .device.product-phone::after {
+  background-image: url('/assets/brand/offpilot-ios-light.svg');
+}
+html[data-platform="android"] .device.product-phone::after {
+  background-image: url('/assets/brand/offpilot-android-dark.svg');
+}
+html[data-platform="android"][data-theme="light"] .device.product-phone::after {
+  background-image: url('/assets/brand/offpilot-android-light.svg');
+}
+/* Contain the projected laptop controls horizontally without creating a scroll
+   container or changing the scene's sticky positioning and vertical overlaps. */
+.sl-mac-reveal { overflow-x: clip; }

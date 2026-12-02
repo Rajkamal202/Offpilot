@@ -1,0 +1,10 @@
+/* Retain the reference's sprite cropping, responsive sizing and theme filters. */
+.store-badge::before { background-image: url("/assets/original/badges/store-badges.jpg"); }
+.play-leaf.lead { -webkit-mask-image: url('/assets/original/images/start/assets/laurel_leading.svg'); mask-image: url('/assets/original/images/start/assets/laurel_leading.svg'); }
+.play-leaf.trail { -webkit-mask-image: url('/assets/original/images/start/assets/laurel_trailing.svg'); mask-image: url('/assets/original/images/start/assets/laurel_trailing.svg'); }
+.travelling-message, .journey-plane { background-image: url('/assets/original/illustrations/crayon-connections.webp'); }
+/* An unavailable provider must not cover the recovered poster with a blank player. */
+#video-frame iframe { opacity: 0; }
+#video-frame.film-live iframe { opacity: 1; }
+@font-face { font-family: 'Manrope'; src: url('/assets/original/fonts/vendor/manrope.woff2') format('woff2'); font-weight: 200 800; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Instrument Serif'; src: url('/assets/original/fonts/vendor/instrument-serif.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }

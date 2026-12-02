@@ -1,0 +1,91 @@
+/* Viewport-fit rules preserved from the restored HTML seed */
+:root { --tc-vw: 1vw; }
+[data-tc-pin-tail] { height: var(--tc-pin, 0px); }
+
+@media (max-width: 700px) {
+  [data-tc-w="0"][data-tc-w="0"][data-tc-w="0"][data-tc-w="0"][data-tc-w="0"][data-tc-w="0"][data-tc-w="0"][data-tc-w="0"] {
+    --mobile-header-top: 12px;
+  }
+}
+@media (max-width: 700px) {
+  [data-tc-w="1"][data-tc-w="1"][data-tc-w="1"][data-tc-w="1"][data-tc-w="1"][data-tc-w="1"][data-tc-w="1"][data-tc-w="1"] {
+    --mobile-icons-span: min(22.6229 * var(--tc-vw, 1vw), 110px);
+  }
+}
+@media (min-width: 701px) {
+  [data-tc-w="1"][data-tc-w="1"][data-tc-w="1"][data-tc-w="1"][data-tc-w="1"][data-tc-w="1"][data-tc-w="1"][data-tc-w="1"] {
+    --mobile-icons-span: min(18.0144 * var(--tc-vw, 1vw), 212px);
+  }
+}
+@media (max-width: 700px) {
+  [data-tc-w="2"][data-tc-w="2"][data-tc-w="2"][data-tc-w="2"][data-tc-w="2"][data-tc-w="2"][data-tc-w="2"][data-tc-w="2"] {
+    scroll-margin-top: 96px;
+  }
+}
+@media (min-width: 701px) and (max-width: 1100px) {
+  [data-tc-w="2"][data-tc-w="2"][data-tc-w="2"][data-tc-w="2"][data-tc-w="2"][data-tc-w="2"][data-tc-w="2"][data-tc-w="2"] {
+    scroll-margin-top: 151px;
+  }
+}
+@media (min-width: 1101px) {
+  [data-tc-w="2"][data-tc-w="2"][data-tc-w="2"][data-tc-w="2"][data-tc-w="2"][data-tc-w="2"][data-tc-w="2"][data-tc-w="2"] {
+    scroll-margin-top: 115px;
+  }
+}
+@media (max-width: 700px) {
+  [data-tc-w="3"][data-tc-w="3"][data-tc-w="3"][data-tc-w="3"][data-tc-w="3"][data-tc-w="3"][data-tc-w="3"][data-tc-w="3"] {
+    transform: translate(0px, -9vh) scale(0.94);
+    opacity: 0;
+  }
+}
+@media (min-width: 701px) {
+  [data-tc-w="3"][data-tc-w="3"][data-tc-w="3"][data-tc-w="3"][data-tc-w="3"][data-tc-w="3"][data-tc-w="3"][data-tc-w="3"] {
+    transform: translate(0px, 0vh) scale(1);
+    opacity: 1;
+  }
+}
+@media (max-width: 1200px) {
+  [data-tc-w="4"][data-tc-w="4"][data-tc-w="4"][data-tc-w="4"][data-tc-w="4"][data-tc-w="4"][data-tc-w="4"][data-tc-w="4"] {
+    transform: translate(min(-323.62px, -1 * 42.3782 * var(--tc-vw, 1vw) + 18.65px), max(152.28px, 19.9406 * var(--tc-vw, 1vw) - 8.76px)) rotate(-50.4deg) scale(0.832);
+  }
+}
+@media (min-width: 1201px) {
+  [data-tc-w="4"][data-tc-w="4"][data-tc-w="4"][data-tc-w="4"][data-tc-w="4"][data-tc-w="4"][data-tc-w="4"][data-tc-w="4"] {
+    transform: translate(-481.42px, 226.54px) rotate(-50.4deg) scale(0.832);
+  }
+}
+@media (max-width: 900px) {
+  [data-tc-w="5"][data-tc-w="5"][data-tc-w="5"][data-tc-w="5"][data-tc-w="5"][data-tc-w="5"][data-tc-w="5"][data-tc-w="5"] {
+    padding-bottom: max(3.077 * var(--tc-vw, 1vw) + 7.19px, 5.1532 * var(--tc-vw, 1vw) + 0.5559vh - 5.75px);
+  }
+}
+@media (min-width: 901px) {
+  [data-tc-w="5"][data-tc-w="5"][data-tc-w="5"][data-tc-w="5"][data-tc-w="5"][data-tc-w="5"][data-tc-w="5"][data-tc-w="5"] {
+    padding-bottom: calc(3.6695 * var(--tc-vw, 1vw) + 12.02px);
+  }
+}
+@media (min-width: 701px) {
+  [data-tc-w="10"][data-tc-w="10"][data-tc-w="10"][data-tc-w="10"][data-tc-w="10"][data-tc-w="10"][data-tc-w="10"][data-tc-w="10"] {
+    --scene-width: min(57.0078 * var(--tc-vw, 1vw), 0.2942 * var(--tc-vw, 1vw) + 818.43px);
+  }
+  [data-tc-w="11"][data-tc-w="11"][data-tc-w="11"][data-tc-w="11"][data-tc-w="11"][data-tc-w="11"][data-tc-w="11"][data-tc-w="11"] {
+    left: max(24px, 49.9714 * var(--tc-vw, 1vw) - 599.35px);
+    width: min(100 * var(--tc-vw, 1vw) - 48px, 1200px);
+    height: min(38.0222 * var(--tc-vw, 1vw) + 127.66px, 0.1961 * var(--tc-vw, 1vw) + 673.62px);
+  }
+}
+@media (min-width: 701px) and (max-width: 900px) {
+  [data-tc-w="11"][data-tc-w="11"][data-tc-w="11"][data-tc-w="11"][data-tc-w="11"][data-tc-w="11"][data-tc-w="11"][data-tc-w="11"] {
+    top: 293px;
+  }
+}
+@media (min-width: 901px) and (max-width: 1100px) {
+  [data-tc-w="11"][data-tc-w="11"][data-tc-w="11"][data-tc-w="11"][data-tc-w="11"][data-tc-w="11"][data-tc-w="11"][data-tc-w="11"] {
+    top: calc(6.7313 * var(--tc-vw, 1vw) + 230.31px);
+  }
+}
+@media (min-width: 1101px) {
+  [data-tc-w="11"][data-tc-w="11"][data-tc-w="11"][data-tc-w="11"][data-tc-w="11"][data-tc-w="11"][data-tc-w="11"][data-tc-w="11"] {
+    top: min(7.0109 * var(--tc-vw, 1vw) + 191.01px, 292px);
+  }
+}
