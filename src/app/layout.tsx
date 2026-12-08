@@ -4,6 +4,7 @@ import type { CSSProperties, ReactNode } from 'react';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import OffpilotRuntime from '@/components/OffpilotRuntime';
+import { websiteOrigin } from '@/lib/website-info';
 
 import '@/styles/9a458cda-platform.css';
 import '@/styles/015a758d-style.css';
@@ -31,7 +32,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://offpilot.app'),
+  metadataBase: new URL(websiteOrigin),
   title: 'OffPilot — Coming Soon: Block Reels & Shorts, Keep Your DMs',
   description:
     'OffPilot helps you block addictive Reels, Shorts, and Spotlight feeds while keeping DMs and real connections. Coming soon on iOS, Android, and Chrome.',

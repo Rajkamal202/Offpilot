@@ -114,7 +114,7 @@ export function initOffpilotRuntime(): () => void {
   ];
   const main = $('#main');
   const wrappers: HTMLElement[] = [];
-  const sections = $$(':scope > .product-reveal, :scope > .video-section', main);
+  const sections = $$(':scope > .product-reveal', main);
 
   function unwrapMobile() {
     if (wrappers.length) {
@@ -213,16 +213,6 @@ export function initOffpilotRuntime(): () => void {
     apps.classList.toggle('crayon-ready', !reduced.matches);
     if (!reduced.matches) inView(apps, (yes) => { if (yes) apps.classList.add('is-drawn'); }, 0.35, true);
   }
-
-  const growth = $('.video-growth');
-  const shell = $('.video-shell', growth);
-  watch(() => {
-    if (!growth || !shell) return;
-    const from = innerHeight * 0.9;
-    const to = (header?.getBoundingClientRect().bottom || 0) + 24;
-    const p = reduced.matches ? 1 : ease((from - growth.getBoundingClientRect().top) / Math.max(1, from - to));
-    shell.style.setProperty('--video-scale', String(0.78 + 0.22 * p));
-  });
 
   // Removes deck
   const runway = $('.removes-runway');
@@ -564,121 +554,11 @@ export function initOffpilotRuntime(): () => void {
     );
   }
 
-  // Local preview film playback (avoids broken third-party embeds)
-  const film = $('#video-frame');
-  const filmVideo = $<HTMLVideoElement>('.film-local-video', film);
-  const sound = $('#sound-toggle');
-  let playing = false;
-  let muted = true;
-
-  function playFilm(value: boolean) {
-    playing = value;
-    film?.setAttribute('aria-pressed', String(value));
-    film?.setAttribute('aria-label', `${value ? 'Pause' : 'Play'} OffPilot preview film`);
-    if (filmVideo) {
-      filmVideo.style.opacity = value ? '1' : '0';
-      if (value && !reduced.matches) {
-        filmVideo.play().catch(() => {});
-      } else {
-        filmVideo.pause();
-      }
-    }
-  }
-
-  const onShellEnter = (e: PointerEvent) => {
-    if (e.pointerType === 'mouse') playFilm(true);
-  };
-  const onShellLeave = (e: PointerEvent) => {
-    if (e.pointerType === 'mouse') playFilm(false);
-  };
-  const onShellFocusOut = (e: FocusEvent) => {
-    if (shell && !shell.contains(e.relatedTarget as Node | null)) playFilm(false);
-  };
-  shell?.addEventListener('pointerenter', onShellEnter);
-  shell?.addEventListener('pointerleave', onShellLeave);
-  shell?.addEventListener('focusout', onShellFocusOut);
-  cleanups.push(() => {
-    shell?.removeEventListener('pointerenter', onShellEnter);
-    shell?.removeEventListener('pointerleave', onShellLeave);
-    shell?.removeEventListener('focusout', onShellFocusOut);
-  });
-
-  const onFilmClick = () => {
-    playFilm(!playing);
-  };
-  const onFilmKeyDown = (e: KeyboardEvent) => {
-    if (e.key === ' ' || e.key === 'Enter') {
-      e.preventDefault();
-      playFilm(!playing);
-    }
-  };
-  film?.addEventListener('click', onFilmClick);
-  film?.addEventListener('keydown', onFilmKeyDown);
-  cleanups.push(() => {
-    film?.removeEventListener('click', onFilmClick);
-    film?.removeEventListener('keydown', onFilmKeyDown);
-  });
-
-  const onSoundClick = () => {
-    muted = !muted;
-    if (filmVideo) {
-      filmVideo.muted = muted;
-      filmVideo.volume = muted ? 0 : 1;
-    }
-    if (sound) {
-      sound.textContent = muted ? 'Sound off' : 'Sound on';
-      sound.setAttribute('aria-pressed', String(!muted));
-    }
-    playFilm(true);
-  };
-  sound?.addEventListener('click', onSoundClick);
-  cleanups.push(() => sound?.removeEventListener('click', onSoundClick));
-
-  inView(
-    film,
-    (yes) => {
-      playFilm(yes && !reduced.matches);
-    },
-    0.35
-  );
-
-  const onVisibilityChange = () => {
-    if (document.hidden) playFilm(false);
-  };
-  document.addEventListener('visibilitychange', onVisibilityChange);
-  cleanups.push(() => document.removeEventListener('visibilitychange', onVisibilityChange));
-
-  const filmSection = $('#film');
-  function filmOffset() {
-    if (filmSection && header) {
-      filmSection.style.scrollMarginTop = `${Math.ceil(header.getBoundingClientRect().bottom + 20)}px`;
-    }
-  }
   if (header) {
-    const headerObs = new ResizeObserver(() => {
-      filmOffset();
-      schedule();
-    });
+    const headerObs = new ResizeObserver(schedule);
     headerObs.observe(header);
     cleanups.push(() => headerObs.disconnect());
   }
-  filmOffset();
-
-  const onFilmLinkClick = (e: MouseEvent) => {
-    const a = (e.target as Element | null)?.closest<HTMLAnchorElement>('a[href]');
-    if (!a || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-    const url = new URL(a.href, location.href);
-    if (url.origin === location.origin && url.pathname === location.pathname && url.hash === '#film' && filmSection) {
-      e.preventDefault();
-      history.pushState(null, '', '#film');
-      scrollTo({
-        top: Math.max(0, scrollY + filmSection.getBoundingClientRect().top - (header?.getBoundingClientRect().bottom || 0) - 20),
-        behavior: reduced.matches ? 'instant' : 'smooth',
-      });
-    }
-  };
-  document.addEventListener('click', onFilmLinkClick);
-  cleanups.push(() => document.removeEventListener('click', onFilmLinkClick));
 
   // WebGL 3D Laptop
   const cleanupLaptop = initCloneLaptop({ watch, schedule, clamp, ease, reduced, mobile, $, $$ });
@@ -715,12 +595,10 @@ export function initOffpilotRuntime(): () => void {
       width = innerWidth;
       layoutMobile();
     }
-    filmOffset();
     schedule();
   };
   const onLoad = () => {
     layoutMobile();
-    filmOffset();
     schedule();
   };
   addEventListener('scroll', onScroll, { passive: true });

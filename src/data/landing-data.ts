@@ -191,7 +191,6 @@ export const FOOTER_PRODUCT: FooterLink[] = [
   { label: 'Product overview', href: '/product' },
   { label: 'How it works', href: '/how-it-works' },
   { label: 'Interactive demo', href: '/#demo' },
-  { label: 'Product film', href: '/#film' },
   { label: 'Chrome extension', href: '/#desktop', badge: 'Soon' },
 ];
 
@@ -212,8 +211,10 @@ export const FOOTER_COMPANY: FooterLink[] = [
 export const FOOTER_LAUNCH: FooterLink[] = [
   { label: 'iOS · App Store', href: '/#coming-soon', badge: 'Soon' },
   { label: 'Android · Google Play', href: '/#coming-soon', badge: 'Soon' },
-  { label: 'Privacy Policy', href: '/privacy' },
+  { label: 'Privacy Policy', href: '/privacy-policy' },
+  { label: 'Delete Account', href: '/delete-account' },
   { label: 'Terms of Service', href: '/terms' },
+  { label: 'Contact', href: '/contact' },
 ];
 
 export interface FeedPreviewPlatform {
