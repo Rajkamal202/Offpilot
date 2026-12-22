@@ -51,12 +51,16 @@ test('uses the confirmed release, operator and support details on the legal page
   const contact = await (await fetch(new URL('/contact', site))).text();
 
   assert.ok(deletion.includes('Delete from the Android app'), 'In-app deletion instructions');
+  assert.ok(deletion.includes('Delete from the iOS app'), 'iOS in-app deletion instructions');
   assert.ok(deletion.includes('mailto:official@lightnoteai.com?subject=Delete%20my%20OffPilot%20account'));
   assert.ok(contact.includes('href="mailto:official@lightnoteai.com"'));
   assert.ok(privacy.includes('href="mailto:official@lightnoteai.com"'));
   assert.ok(privacy.includes('Off-pilot'), 'Privacy operator');
   assert.ok(terms.includes('Off-pilot'), 'Terms operator');
   assert.ok(privacy.includes('Version 1.0.0'), 'Policy release version');
+  assert.ok(privacy.includes('iOS data and permissions'));
+  assert.ok(privacy.includes('iOS Keychain'));
+  assert.ok(privacy.includes('StoreKit'));
   for (const inactiveService of ['Cloud Firestore', 'RevenueCat', 'Firebase Analytics']) {
     assert.ok(!privacy.includes(inactiveService), inactiveService);
     assert.ok(!deletion.includes(inactiveService), inactiveService);
@@ -171,6 +175,28 @@ test('deletion approval is invalidated by MFA enrollment or token revocation', {
 
     assert.equal((await post({ action: 'delete' }, { cookie: proof })).status, change === 'mfa' ? 403 : 401);
     assert.equal((await auth.getUser(uid)).uid, uid);
+  }
+});
+
+test('an Apple-linked account uses in-app revocation instead of browser deletion', { skip: !emulator }, async () => {
+  assert.match(emulator, /^(127\.0\.0\.1|localhost):\d+$/);
+  assert.match(project, /^demo-/);
+  const { initializeApp } = await import('firebase-admin/app');
+  const { getAuth } = await import('firebase-admin/auth');
+  const auth = getAuth(initializeApp({ projectId: project }, 'offpilot-apple-linked-test'));
+  const email = randomUUID() + '@example.test';
+  const password = randomUUID();
+  const { uid } = await auth.createUser({ email, password, emailVerified: true });
+  await auth.updateUser(uid, { providerToLink: { providerId: 'apple.com', uid: randomUUID() } });
+  try {
+    assert.ok((await auth.getUser(uid)).providerData.some(({ providerId }) => providerId === 'apple.com'));
+    const start = await post({ action: 'start', email, confirmed: true });
+    const verification = await post({ action: 'password', email, password }, { cookie: cookieFrom(start) });
+    assert.equal(verification.status, 403);
+    assert.match(await verification.text(), /OffPilot iOS app/);
+    assert.equal((await auth.getUser(uid)).uid, uid);
+  } finally {
+    await auth.deleteUser(uid);
   }
 });
 

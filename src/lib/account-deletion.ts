@@ -102,6 +102,9 @@ function checkAccount(settings: Settings, expectedEmail: string, user: UserRecor
   if (user.disabled || !user.email || emailHash(settings, user.email) !== expectedEmail) {
     throw verificationError();
   }
+  if (user.providerData.some(({ providerId }) => providerId === 'apple.com')) {
+    throw new DeletionError(403, 'For an account linked to Apple, use Delete Account in the OffPilot iOS app or contact OffPilot for help.');
+  }
   if (user.multiFactor?.enrolledFactors.length) throw secondFactorError();
 }
 
