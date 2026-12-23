@@ -8,7 +8,6 @@ import WaitlistForm from './WaitlistForm';
 import styles from './waitlist.module.css';
 
 const platforms = ['android', 'ios'] as const;
-const shareImage = '/assets/brand/offpilot-share.png';
 
 export type WaitlistPageProps = {
   searchParams: Promise<{ source?: string | string[]; utm_source?: string | string[] }>;
@@ -22,13 +21,7 @@ export function waitlistPageMetadata(platform?: WaitlistPlatform) {
       : 'Join the OffPilot Waitlist — Android and iPhone';
   const path = platform ? waitlistPlatforms[platform].href : '/waitlist';
   const description = `Join the OffPilot waitlist for ${platform ? waitlistPlatforms[platform].label : 'Android or iPhone'} and hear about the ${launchDateLabel} launch.`;
-  const metadata = publicPageMetadata(path, title, description);
-
-  return {
-    ...metadata,
-    openGraph: { ...metadata.openGraph, images: [shareImage] },
-    twitter: { ...metadata.twitter, card: 'summary_large_image' as const, images: [shareImage] },
-  };
+  return publicPageMetadata(path, title, description);
 }
 
 function DevicePreview({ platform }: { platform: WaitlistPlatform }) {

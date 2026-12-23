@@ -1,4 +1,5 @@
 import type { CSSProperties } from 'react';
+import OffpilotLogo from '@/components/OffpilotLogo';
 import { REMOVES_MORE_LOGOS } from '@/data/landing-data';
 
 export default function RemovesDeckSection() {
@@ -8,14 +9,9 @@ export default function RemovesDeckSection() {
         <div className="removes-stage">
           <div className="removes-inner" data-tc-w="3">
             <p className="removes-title">
-              <span className="removes-brand" style={{ display: 'none' }}>
-                <img
-                  className="sl-wordmark"
-                  src="/assets/brand/offpilot-wordmark.svg"
-                  alt="OffPilot"
-                  width={760}
-                  height={160}
-                />
+              <span className="removes-brand offpilot-lockup" style={{ display: 'none' }}>
+                <OffpilotLogo size={76} />
+                <span>OffPilot</span>
               </span>
               <span className="removes-lead">Plus</span>
               <span className="removes-word" data-app="more">

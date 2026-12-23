@@ -4,6 +4,7 @@ import type { CSSProperties, ReactNode } from 'react';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import OffpilotRuntime from '@/components/OffpilotRuntime';
+import { offpilotLogo, offpilotShareImage } from '@/lib/brand';
 import { websiteOrigin } from '@/lib/website-info';
 
 import '@/styles/9a458cda-platform.css';
@@ -46,22 +47,18 @@ export const metadata: Metadata = {
     description:
       'Keep the good, lose the endless scroll. Coming soon on iOS, Android, and Chrome.',
     type: 'website',
-    images: ['/assets/brand/offpilot-share.png'],
+    images: [offpilotShareImage],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'OffPilot — Coming Soon',
     description:
       'Keep the good, lose the endless scroll. Coming soon on iOS, Android, and Chrome.',
-    images: ['/assets/brand/offpilot-share.png'],
+    images: [offpilotShareImage],
   },
   icons: {
-    icon: [
-      { url: '/assets/brand/offpilot-favicon.svg', type: 'image/svg+xml' },
-      { url: '/assets/brand/offpilot-favicon-48x48.png', sizes: '48x48', type: 'image/png' },
-      { url: '/assets/brand/offpilot-favicon-192x192.png', sizes: '192x192', type: 'image/png' },
-    ],
-    apple: [{ url: '/assets/brand/offpilot-apple-touch-icon.png', sizes: '180x180' }],
+    icon: { url: offpilotLogo.url, sizes: `${offpilotLogo.width}x${offpilotLogo.height}`, type: 'image/png' },
+    apple: { url: offpilotLogo.url, sizes: `${offpilotLogo.width}x${offpilotLogo.height}`, type: 'image/png' },
   },
 };
 

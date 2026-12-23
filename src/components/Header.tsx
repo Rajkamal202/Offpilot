@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import OffpilotLogo from '@/components/OffpilotLogo';
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 import { NAV_ITEMS } from '@/data/landing-data';
@@ -69,7 +70,7 @@ export default function Header() {
       }}
     >
       <Link href="/" className="site-header__brand" aria-label="OffPilot home" onNavigate={closeMenu}>
-        <img src="/assets/brand/offpilot-symbol.svg" width={24} height={24} alt="" />
+        <OffpilotLogo size={24} />
         <span>OffPilot</span>
       </Link>
 

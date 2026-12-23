@@ -83,15 +83,6 @@ html .site-header :is(a, button):focus-visible {
   letter-spacing: -0.055em;
 }
 
-.site-header__brand img {
-  display: block;
-  flex: none;
-}
-
-html[data-theme='light'] .site-header__brand img {
-  filter: brightness(0);
-}
-
 .site-header__nav,
 .site-header__actions {
   display: flex;

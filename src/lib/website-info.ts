@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { offpilotShareImage } from './brand';
 
 const configuredUrl = process.env.OFFPILOT_SITE_URL ?? 'https://offlift.vercel.app';
 const publicUrl = new URL(configuredUrl);
@@ -18,7 +19,7 @@ export function publicPageMetadata(path: string, title: string, description: str
     description,
     alternates: { canonical: url },
     robots: { index: true, follow: true },
-    openGraph: { title, description, url, type: 'website', siteName: 'OffPilot' },
-    twitter: { title, description, card: 'summary' },
+    openGraph: { title, description, url, type: 'website', siteName: 'OffPilot', images: [offpilotShareImage] },
+    twitter: { title, description, card: 'summary_large_image', images: [offpilotShareImage] },
   };
 }

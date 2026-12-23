@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import OffpilotLogo from '@/components/OffpilotLogo';
 import {
   FOOTER_COMPANY,
   FOOTER_LAUNCH,
@@ -10,20 +11,15 @@ export default function Footer() {
   return (
     <footer className="site-footer">
       <div className="footer-identity">
-        <Link className="brand" href="/" aria-label="OffPilot home">
-          <img
-            className="sl-wordmark"
-            src="/assets/brand/offpilot-wordmark.svg"
-            alt="OffPilot"
-            width={760}
-            height={160}
-          />
+        <Link className="brand offpilot-lockup" href="/" aria-label="OffPilot home">
+          <OffpilotLogo size={24} />
+          <span>OffPilot</span>
         </Link>
         <p className="footer-tagline">
           Keep your DMs, lose the endless scroll. Coming soon on iOS, Android, and Chrome.
         </p>
         <p className="footer-copy">© 2026 OffPilot. All rights reserved.</p>
-        <img className="footer-mark" src="/assets/brand/offpilot-symbol.svg" alt="" aria-hidden="true" />
+        <OffpilotLogo size={84} className="footer-mark" />
       </div>
 
       <nav className="footer-column" aria-label="Product">
