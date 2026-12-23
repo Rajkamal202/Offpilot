@@ -12,7 +12,7 @@ export default function Footer() {
     <footer className="site-footer">
       <div className="footer-identity">
         <Link className="brand offpilot-lockup" href="/" aria-label="OffPilot home">
-          <OffpilotLogo size={24} />
+          <OffpilotLogo size={36} />
           <span>OffPilot</span>
         </Link>
         <p className="footer-tagline">

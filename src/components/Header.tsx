@@ -70,7 +70,7 @@ export default function Header() {
       }}
     >
       <Link href="/" className="site-header__brand" aria-label="OffPilot home" onNavigate={closeMenu}>
-        <OffpilotLogo size={24} />
+        <OffpilotLogo size={38} />
         <span>OffPilot</span>
       </Link>
 
