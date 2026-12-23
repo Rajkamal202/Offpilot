@@ -13,6 +13,7 @@ const sections = [
   { id: 'android', label: 'Android data and permissions' },
   { id: 'ios', label: 'iOS data and permissions' },
   { id: 'website', label: 'Website and deletion requests' },
+  { id: 'ios-waitlist', label: 'Launch waitlist' },
   { id: 'providers', label: 'Service providers and processing locations' },
   { id: 'retention', label: 'Security and retention' },
   { id: 'deletion', label: 'Account and data deletion' },
@@ -24,7 +25,7 @@ export default function PrivacyPolicyPage() {
   return (
     <CompliancePage title={<>OffPilot <em>Privacy Policy</em></>} description={description} contents={sections}>
       <div className={styles.notice}>
-        <p><strong>Last updated</strong> <time dateTime="2026-12-22">December 22, 2026</time></p>
+        <p><strong>Last updated</strong> <time dateTime="2026-12-24">December 24, 2026</time></p>
       </div>
 
       <section id="scope">
@@ -58,6 +59,11 @@ export default function PrivacyPolicyPage() {
         <h2>Website and deletion requests</h2>
         <p>This website saves your light or dark theme preference in your browser. Website hosting processes network information such as IP addresses and request metadata to serve and protect the site.</p>
         <p>When browser verification is available, we use your registered email to bind the request to a short-lived browser session. If you verify with a password, the website passes it securely to Firebase Authentication. If you choose Google, Google Identity Services provides a sign-in credential which the server checks against the linked Firebase account. A verified session stores the account identifier briefly so the server can complete the deletion you confirm. The website applies rate limits to help prevent abuse.</p>
+      </section>
+
+      <section id="ios-waitlist">
+        <h2>Launch waitlist</h2>
+        <p>If you join the Android or iPhone waitlist, OffPilot stores your email address, platform, signup time, and referral source when provided in a private Google Sheet. We use your email to notify you about the launch. You can request removal from the waitlist through <Link href="/contact">Contact OffPilot</Link>.</p>
       </section>
 
       <section id="providers">

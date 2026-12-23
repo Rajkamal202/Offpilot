@@ -3,15 +3,17 @@ import { isIP } from 'node:net';
 import { type NextRequest, NextResponse } from 'next/server';
 
 import {
-  DeletionError, deleteVerifiedAccount, deletionSettings, newIntent, openSession, rateLimit,
+  DeletionError, deleteVerifiedAccount, deletionSettings, newIntent, openSession,
   requestLifetime, signSession, verificationLifetime, verificationRateKey, verifyGoogle, verifyPassword,
 } from '@/lib/account-deletion';
+import { createRateLimiter } from '@/lib/rate-limit';
 import { websiteOrigin } from '@/lib/website-info';
 
 export const runtime = 'nodejs';
 
 const cookieName = 'offpilot_deletion';
 const maxBodySize = 16_384;
+const rateLimit = createRateLimiter();
 
 function json(body: object, status = 200, headers: Record<string, string> = {}) {
   return NextResponse.json(body, {

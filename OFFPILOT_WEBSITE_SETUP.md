@@ -40,6 +40,20 @@ The endpoint requires confirmation of the deployed account data scope before acc
 
 ## Environment
 
+### Android and iOS launch waitlist
+
+The hero countdown uses 1 January 2027 at midnight IST (31 December 2026 at 18:30 UTC). The primary hero link opens `/waitlist`. Recognized Android and iOS devices go straight to their platform page. Desktop visitors choose between `/android-waitlist` and `/ios-waitlist`. Registrations use the same-origin `POST /api/waitlist` handler. The existing `POST /api/ios-waitlist` route continues to register iOS signups.
+
+1. Set the server-side `GOOGLE_APPS_SCRIPT_URL` to the existing Apps Script `/exec` URL in `.env.local` and Vercel. The web app writes to the `Waitlist` tab in the private Offpilot Waitlist 2027 spreadsheet. It creates the timestamp and checks for duplicates per platform. The website forwards an explicit `utm_source` or `source` when present. Its own links identify the placement when the visitor arrives without a campaign tag.
+2. Apply a Vercel Firewall rate limit for POST requests to both waitlist API routes by source IP, starting at 10 requests per minute. Each running application instance also enforces this limit. Set `OFFPILOT_SITE_URL` to the public HTTPS origin. [Vercel WAF rate limiting](https://vercel.com/docs/vercel-firewall/vercel-waf/rate-limiting)
+3. Redeploy the Next.js app and submit one clearly labeled test address on both platform pages. Confirm both platform rows and their timestamps in Google Sheets. Repeat one signup with different casing and confirm that it produces no additional row. Remove the two test rows after verification.
+
+The prior waitlist SQL is [archived outside the active migration directory](supabase/archive/waitlist/). If a production table contains real registrations, export it read-only with a project administrator, then compare normalized email and platform pairs to the private Sheet. Import only missing pairs as raw values with their original source and timestamp. Verify the imported rows and retain the original records until the project owner reviews the migration.
+
+Run `node --test verification/ios-waitlist.test.mjs` against a fresh local server to check routing and request validation. Set `OFFPILOT_TEST_URL` if the local server uses a port other than 3100. Run `node --conditions=react-server --experimental-strip-types --test verification/waitlist-apps-script.test.mjs verification/launch-countdown.test.mjs` to check response handling and countdown boundaries without writing to the Sheet.
+
+### Account deletion
+
 Install with Node.js 22 or newer and `npm ci`. Use [.env.example](.env.example) as a template for a private local `.env.local` or configure Vercel project environment variables.
 
 | Variable | Where to obtain or set it |

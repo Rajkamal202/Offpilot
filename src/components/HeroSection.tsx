@@ -1,4 +1,6 @@
 import Link from 'next/link';
+import LaunchCountdown from '@/components/LaunchCountdown';
+import WaitlistEntryLink from '@/components/waitlist/WaitlistEntryLink';
 import { HERO_DOODLES } from '@/data/landing-data';
 import '@/styles/hero.css';
 
@@ -27,8 +29,18 @@ export default function HeroSection() {
             <span>Block Reels, Shorts, and distracting feeds. Your DMs stay right where they belong.</span>
           </p>
 
+          <div className="hero-launch">
+            <div className="hero-launch-action">
+              <WaitlistEntryLink href="/waitlist" source="home-hero" className="hero-action-primary hero-waitlist-cta">
+                Join the waitlist <span aria-hidden="true">→</span>
+              </WaitlistEntryLink>
+              <p>For Android and iPhone</p>
+            </div>
+            <LaunchCountdown />
+          </div>
+
           <div className="hero-actions">
-            <Link href="/product" className="hero-action-primary">Explore OffPilot</Link>
+            <Link href="/product" className="hero-action-secondary">Explore OffPilot</Link>
             <a href="#difference" className="hero-action-secondary">
               <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                 <circle cx="12" cy="12" r="9" stroke="currentColor" strokeWidth="1.5" />
@@ -38,14 +50,10 @@ export default function HeroSection() {
             </a>
           </div>
 
-          <p className="hero-availability">
-            <span className="hero-launch-label">Coming soon</span>
-            <span>iOS <span aria-hidden="true">/</span> Android <span aria-hidden="true">/</span> Chrome</span>
-          </p>
         </div>
 
         <div className="hero-base">
-          <a href="#difference" aria-label="Scroll to the OffPilot product preview">
+          <a href="#difference" aria-label="A better kind of connected. Scroll to the OffPilot product preview">
             <span className="hero-scroll-line" aria-hidden="true" />
             A better kind of connected
           </a>

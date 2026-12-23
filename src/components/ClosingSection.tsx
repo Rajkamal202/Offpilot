@@ -1,6 +1,9 @@
 import Link from 'next/link';
 import StoreBadges from '@/components/StoreBadges';
+import WaitlistEntryLink from '@/components/waitlist/WaitlistEntryLink';
 import { PLATFORM_STATUS } from '@/data/landing-data';
+import { launchDateLabel, launchDateTime } from '@/lib/launch';
+import { isWaitlistPlatform, waitlistPlatforms } from '@/lib/waitlist';
 
 export default function ClosingSection() {
   return (
@@ -30,8 +33,8 @@ export default function ClosingSection() {
       </h2>
 
       <p className="closing-lead">
-        OffPilot is coming soon on the App Store, Google Play, and Chrome. Official download links and setup guides
-        will go live here at launch.
+        OffPilot launches on Android and iPhone on <time dateTime={launchDateTime}>{launchDateLabel}</time>.
+        OffPilot for Chrome is also coming soon.
       </p>
 
       <StoreBadges className="closing-store-badges" />
@@ -45,6 +48,11 @@ export default function ClosingSection() {
             </div>
             <h3>{item.store}</h3>
             <p>{item.detail}</p>
+            {isWaitlistPlatform(item.id) && (
+              <WaitlistEntryLink className="launch-card-waitlist" href={waitlistPlatforms[item.id].href} source="home-launch">
+                Join the {waitlistPlatforms[item.id].label} waitlist <span aria-hidden="true">→</span>
+              </WaitlistEntryLink>
+            )}
           </article>
         ))}
       </div>

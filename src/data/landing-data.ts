@@ -1,3 +1,5 @@
+import { launchDateLabel } from '@/lib/launch';
+
 export interface NavItem {
   href: string;
   label: string;
@@ -314,7 +316,7 @@ export interface FaqItem {
 export const FAQ_ITEMS: FaqItem[] = [
   {
     q: 'When will OffPilot be available?',
-    a: 'OffPilot is coming soon on iOS, Android, and Chrome. Official store download links will appear right here as soon as release goes live.',
+    a: `OffPilot is scheduled to launch on Android and iPhone on ${launchDateLabel} at midnight IST. Join the waitlist to get the launch update. OffPilot for Chrome is coming soon.`,
   },
   {
     q: 'Can I still use DMs and messaging?',
